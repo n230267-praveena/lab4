@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Bites | RGUKT Canteen</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/typewriter-effect@2.21.0/dist/core.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>Campus<span>Bites</span></h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#cart">My Cart</a>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div id="particles-js"></div>
+
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO RGUKT CANTEEN</p>
+            <h1>Good Food, Good Mood!</h1>
+            <h2 id="typing-text"></h2>
+            <p>Fresh meals, affordable prices and happy moments.</p>
+            <a href="#menu" class="explore-btn">Explore Menu</a>
+        </div>
+    </header>
+
+    <section id="menu">
+        <div class="section-heading">
+            <p>WHAT WE SERVE</p>
+            <h1>Our Food Menu</h1>
+        </div>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search your favourite food..."
+        >
+
+        <div class="food-container" id="foodContainer">
+
+            <div class="food-card" data-tilt>
+                
+                <h2>Veg Fried Rice</h2>
+                <p>Fresh vegetable fried rice</p>
+                <h3>₹80</h3>
+                <button onclick="addToCart('Veg Fried Rice')">Add to Cart</button>
+            </div>
+
+            <div class="food-card" data-tilt>
+                
+                <h2>Chicken Biryani</h2>
+                <p>Delicious chicken biryani</p>
+                <h3>₹150</h3>
+                <button onclick="addToCart('Chicken Biryani')">Add to Cart</button>
+            </div>
+
+            <div class="food-card" data-tilt>
+                
+                <h2>Masala Dosa</h2>
+                <p>Crispy dosa with potato filling</p>
+                <h3>₹60</h3>
+                <button onclick="addToCart('Masala Dosa')">Add to Cart</button>
+            </div>
+
+            <div class="food-card" data-tilt>
+                
+                <h2>Sandwich</h2>
+                <p>Fresh and tasty sandwich</p>
+                <h3>₹50</h3>
+                <button onclick="addToCart('Sandwich')">Add to Cart</button>
+            </div>
+
+            <div class="food-card" data-tilt>
+               
+                <h2>Fresh Juice</h2>
+                <p>Refreshing fruit juice</p>
+                <h3>₹40</h3>
+                <button onclick="addToCart('Fresh Juice')">Add to Cart</button>
+            </div>
+
+        </div>
+
+        <p id="searchMessage"></p>
+    </section>
+
+    <section id="cart">
+        <div class="section-heading">
+            <p>YOUR SELECTION</p>
+            <h1>Shopping Cart</h1>
+        </div>
+
+        <div class="cart-box">
+            <div id="cartItems">
+                <p class="empty-message">Your cart is empty.</p>
+            </div>
+
+            <div class="bill">
+                <p>Subtotal: <span>₹<span id="subtotal">0.00</span></span></p>
+                <p>GST (5%): <span>₹<span id="gst">0.00</span></span></p>
+                <p>Discount (10%): <span>₹<span id="discount">0.00</span></span></p>
+                <hr>
+                <h2>Total: <span>₹<span id="total">0.00</span></span></h2>
+
+                <button class="order-btn" onclick="placeOrder()">Place Order</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h2>Campus<span>Bites</span></h2>
+        <p>Made for the students of RGUKT.</p>
+        <p>© 2026 Campus Bites. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
